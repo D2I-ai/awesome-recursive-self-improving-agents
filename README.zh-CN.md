@@ -108,6 +108,7 @@ Harness是智能体的执行层，决定模型能观察什么、能调用哪些�
 | Decocted Experience | [link](https://doi.org/10.48550/arXiv.2604.04373) | 2026 | L3 |
 | Live-Evo | [link](https://doi.org/10.48550/arXiv.2602.02369) | 2026 | L3 |
 | Memory Transfer Learning | [link](https://doi.org/10.48550/arXiv.2604.14004) | 2026 | L3 |
+| MixUA | [link](https://arxiv.org/abs/2611.10439) | 2026 | L3 |
 
 #### Skill & Tool 模块的自改进
 
